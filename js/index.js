@@ -25,6 +25,7 @@ if (/\.github\.io$/i.test(location.hostname) || new URLSearchParams(location.sea
         return localGetJSON(WEB_CATALOG[url] || url);
     };
 }
+const IS_WEB_BUILD = /\.github\.io$/i.test(location.hostname) || new URLSearchParams(location.search).has("web");
 
 // Not Added Feature
 function dontForgetThePizza(alttext) {
@@ -266,6 +267,19 @@ function generategames(path) {
             if (!localStorage.getItem("clientsgame")) {localStorage.setItem("clientsgame", JSON.stringify(data[0]))};
             gamepath = JSON.parse(localStorage.getItem("clientsgame"));
         };
+        // On the hosted build, a saved build may point at an LFS file from the
+        // full catalog - Pages serves those as pointer text, so fall back.
+        const catalogKeys = {"./assets/json/base.json": "basegame", "./assets/json/modded.json": "moddedgame", "./assets/json/assisted.json": "assisted", "./assets/json/bedrock.json": "bedrockgame", "./assets/json/clients.json": "clientsgame"};
+        const catalogKey = catalogKeys[path];
+        if (IS_WEB_BUILD && catalogKey && gamepath && String(gamepath.link || "").startsWith("./mc")) {
+            gamepath = data[0];
+            localStorage.setItem(catalogKey, JSON.stringify(gamepath));
+            if (catalogKey === "basegame") selectedGame1 = JSON.stringify(gamepath);
+            if (catalogKey === "moddedgame") selectedGame2 = JSON.stringify(gamepath);
+            if (catalogKey === "assisted") selectedGame3 = JSON.stringify(gamepath);
+            if (catalogKey === "bedrockgame") selectedGame4 = JSON.stringify(gamepath);
+            if (catalogKey === "clientsgame") selectedGame5 = JSON.stringify(gamepath);
+        }
         // Keep the hero in sync with the active edition's saved build.
         const profileByPath = {"./assets/json/base.json": "1", "./assets/json/modded.json": "2", "./assets/json/assisted.json": "3", "./assets/json/bedrock.json": "8", "./assets/json/clients.json": "9"};
         if (gamepath && localStorage.getItem("startupprofile") === profileByPath[path]) {
@@ -1928,6 +1942,11 @@ function cloakpage(href) {
 const CRONUS_HOST = "cronus.dutchducksdevelopment.workers.dev";
 
 async function openmc() {		
+	// GitHub Pages serves LFS files as pointer text - never launch those.
+	if (IS_WEB_BUILD && String(gamelink || "").startsWith("./mc")) {
+		dontForgetThePizza("That version isn't bundled on the website. Pick another build from the list.");
+		return;
+	}
 	// Local launch tracking (no network calls in this fork).
 	try {
 		const launchTitle = document.getElementById("gametitle").innerHTML;
