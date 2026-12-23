@@ -84,3 +84,28 @@ Add an entry to `assets/json/base.json`:
   Mojang Studios.
 - ReClover is a personal fork; the upstream launcher code belongs to its
   original authors.
+
+## Publish it as a website
+
+This folder is already a git repository with an initial commit, a Pages
+workflow and a `.nojekyll` file. You only need GitHub access:
+
+```sh
+gh auth login                                              # one time
+gh repo create ReClover-Launcher --public --source=. --push
+```
+
+Without the GitHub CLI:
+
+```sh
+git remote add origin https://github.com/<you>/ReClover-Launcher.git
+git push -u origin main
+```
+
+Then on GitHub open **Settings -> Pages** and set the source to
+**Deploy from a branch**, branch `main`, folder `/ (root)`.
+
+> `mc/` (the 3.7GB client library) is git-ignored on purpose: GitHub Pages has
+> a 1GB site limit and the clients are served far better from your machine.
+> The hosted launcher UI works, but version links only resolve when the
+> clients sit next to it - run `python3 serve.py` locally for full play.
