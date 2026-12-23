@@ -1,0 +1,72 @@
+[
+ {
+  "title": "Latest release WASM",
+  "version": "26.4-beta-wasm",
+  "type": "wasm",
+  "icon": "./assets/images/mc-icons/ice-bricks-wasm.png",
+  "link": "./webclients/26.4-wasm/"
+ },
+ {
+  "title": "Previous Release WASM",
+  "version": "26.3-wasm",
+  "type": "wasm",
+  "icon": "./assets/images/mc-icons/poplar-log-wasm.png",
+  "link": "./webclients/26.3-wasm/"
+ },
+ {
+  "title": "Eaglercraft 1.21.11",
+  "version": "1.21.11-u1",
+  "type": "js",
+  "icon": "./assets/images/mc-icons/nautilus-armor.png",
+  "link": "./webclients/1.21.11/"
+ },
+ {
+  "title": "Eaglercraft 1.20.6 WASM",
+  "version": "1.20.6-pre-wasm",
+  "type": "wasm",
+  "icon": "./assets/images/icons/eaglymc-wasm.png",
+  "link": "./webclients/1.20.6-wasm/"
+ },
+ {
+  "title": "Eaglercraft 1.16.5",
+  "version": "1.16.5",
+  "type": "js",
+  "icon": "./assets/images/wiki-icons/ancient-debris.png",
+  "link": "./webclients/1.16.5/"
+ },
+ {
+  "title": "Astra Client",
+  "version": "1.8.8-v1.6",
+  "type": "js",
+  "icon": "./assets/images/icons/astra-client.png",
+  "link": "./webclients/astraclient/"
+ },
+ {
+  "title": "Winston Horror Client",
+  "version": "1.8.8",
+  "type": "js",
+  "icon": "./assets/images/icons/winston-horror.png",
+  "link": "./webclients/winston-horror/"
+ },
+ {
+  "title": "UwU Client",
+  "version": "1.8.8",
+  "type": "js",
+  "icon": "./assets/images/icons/uwu.svg",
+  "link": "./webclients/uwuclient/"
+ },
+ {
+  "title": "Lite Modpack",
+  "version": "1.6.4",
+  "type": "js",
+  "icon": "./assets/images/mc-icons/command-block.png",
+  "link": "./webclients/modpacks/lite/"
+ },
+ {
+  "title": "Vanilla+ Modpack",
+  "version": "1.6.4",
+  "type": "js",
+  "icon": "./assets/images/mc-icons/command-block.png",
+  "link": "./webclients/modpacks/vanilla/"
+ }
+]

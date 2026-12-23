@@ -1,0 +1,26 @@
+[
+ {
+  "title": "Astra Client",
+  "version": "1.8.8-v1.6",
+  "icon": "./assets/images/icons/astra-client.png",
+  "link": "./webclients/astraclient/",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Winston Horror Client",
+  "version": "1.8.8",
+  "icon": "./assets/images/icons/winston-horror.png",
+  "link": "./webclients/winston-horror/",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "UwU Client",
+  "version": "1.8.8",
+  "icon": "./assets/images/icons/uwu.svg",
+  "link": "./webclients/uwuclient/",
+  "active": true,
+  "download": false
+ }
+]

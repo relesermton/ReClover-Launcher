@@ -1,0 +1,86 @@
+[
+ {
+  "title": "Latest release WASM",
+  "version": "26.4-beta-wasm",
+  "icon": "./assets/images/mc-icons/ice-bricks-wasm.png",
+  "link": "./webclients/26.4-wasm/",
+  "active": true
+ },
+ {
+  "title": "Previous Release WASM",
+  "version": "26.3-wasm",
+  "icon": "./assets/images/mc-icons/poplar-log-wasm.png",
+  "link": "./webclients/26.3-wasm/",
+  "active": true
+ },
+ {
+  "title": "Eaglercraft 1.21.11",
+  "version": "1.21.11-u1",
+  "icon": "./assets/images/mc-icons/nautilus-armor.png",
+  "link": "./webclients/1.21.11/",
+  "active": true
+ },
+ {
+  "title": "Eaglercraft 1.20.6 WASM",
+  "version": "1.20.6-pre-wasm",
+  "icon": "./assets/images/icons/eaglymc-wasm.png",
+  "link": "./webclients/1.20.6-wasm/",
+  "active": true
+ },
+ {
+  "title": "Eaglercraft 1.16.5",
+  "version": "1.16.5",
+  "icon": "./assets/images/wiki-icons/ancient-debris.png",
+  "link": "./webclients/1.16.5/",
+  "active": true
+ },
+ {
+  "title": "Eaglercraft 1.8.8",
+  "version": "1.8.8-u53",
+  "icon": "./assets/images/mc-icons/dirt.png",
+  "link": "./webclients/1.8.8/",
+  "active": true
+ },
+ {
+  "title": "Eaglercraft 1.12.2",
+  "version": "1.12.2-u2",
+  "icon": "./assets/images/mc-icons/grass.png",
+  "link": "./webclients/1.12.2/",
+  "active": true
+ },
+ {
+  "title": "Eaglercraft 1.7.10",
+  "version": "1.7.10",
+  "icon": "./assets/images/wiki-icons/acacia-log.png",
+  "link": "./webclients/1.7.10/",
+  "active": true
+ },
+ {
+  "title": "Eaglercraft 1.5.2",
+  "version": "1.5.2-sp2.01",
+  "icon": "./assets/images/mc-icons/hopper.png",
+  "link": "./webclients/1.5.2/",
+  "active": true
+ },
+ {
+  "title": "Eaglercraft Beta 1.7.3",
+  "version": "b1.7.3",
+  "icon": "./assets/images/mc-icons/sticky-piston.png",
+  "link": "./webclients/b1.7.3/",
+  "active": true
+ },
+ {
+  "title": "Eaglercraft Alpha 1.2.6",
+  "version": "a1.2.6",
+  "icon": "./assets/images/mc-icons/jack-o-lantern.png",
+  "link": "./webclients/a1.2.6/",
+  "active": true
+ },
+ {
+  "title": "Eaglercraft Classic 0.30",
+  "version": "c0.30",
+  "icon": "./assets/images/mc-icons/tnt.png",
+  "link": "./webclients/c0.30/",
+  "active": true
+ }
+]

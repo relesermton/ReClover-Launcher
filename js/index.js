@@ -8,6 +8,24 @@ function getJSON(url) {
     return _jsonCache[url];
 }
 
+// The hosted build (GitHub Pages) can't serve the 3.7GB LFS library, so it
+// swaps in curated catalogs whose clients live in ./webclients/.
+const WEB_CATALOG = {
+    "./assets/json/base.json": "./assets/json/web/base.json",
+    "./assets/json/modded.json": "./assets/json/web/modded.json",
+    "./assets/json/assisted.json": "./assets/json/web/assisted.json",
+    "./assets/json/bedrock.json": "./assets/json/web/bedrock.json",
+    "./assets/json/clients.json": "./assets/json/web/clients.json",
+    "./assets/json/base-downloads.json": "./assets/json/web/base-downloads.json",
+    "./assets/json/modded-downloads.json": "./assets/json/web/modded-downloads.json"
+};
+if (/\.github\.io$/i.test(location.hostname) || new URLSearchParams(location.search).has("web")) {
+    const localGetJSON = getJSON;
+    getJSON = function (url) {
+        return localGetJSON(WEB_CATALOG[url] || url);
+    };
+}
+
 // Not Added Feature
 function dontForgetThePizza(alttext) {
     clearTimeout()

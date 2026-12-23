@@ -1,0 +1,25 @@
+[
+ {
+  "title": "Lite Modpack",
+  "version": "1.6.4",
+  "icon": "./assets/images/mc-icons/command-block.png",
+  "link": "./webclients/modpacks/lite/",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Vanilla+ Modpack",
+  "version": "1.6.4",
+  "icon": "./assets/images/mc-icons/command-block.png",
+  "link": "./webclients/modpacks/vanilla/",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Eaglerforge",
+  "version": "1.8.8-v1.3.2",
+  "icon": "./assets/images/icons/eaglerforge.png",
+  "link": "./webclients/eaglerforge/",
+  "active": true
+ }
+]

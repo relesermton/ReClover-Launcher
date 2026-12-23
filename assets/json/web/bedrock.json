@@ -1,0 +1,23 @@
+[
+ {
+  "title": "Eaglercraft Bedrock WASM",
+  "version": "cronus-26.3-wasm",
+  "icon": "./assets/images/wiki-icons/bedrock-wasm.png",
+  "link": "https://cronus.colbster937.dev",
+  "active": true
+ },
+ {
+  "title": "MCPE 0.6.1",
+  "version": "a0.6.1",
+  "icon": "./assets/images/mc-icons/grass.png",
+  "link": "./webclients/MCPE/",
+  "active": true
+ },
+ {
+  "title": "MCPE 0.1.0",
+  "version": "a0.1.0",
+  "icon": "./assets/images/mc-icons/grass.png",
+  "link": "./webclients/MCPE-0.1.0/",
+  "active": true
+ }
+]
