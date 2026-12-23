@@ -1,0 +1,146 @@
+[
+ {
+  "title": "Chromium Client WASM",
+  "version": "26.2-u1-wasm",
+  "icon": "./assets/images/icons/chrome.png",
+  "link": "./mc/chromium-client",
+  "active": true
+ },
+ {
+  "title": "Eclipse Client",
+  "version": "1.19-1.0.8-wasm",
+  "icon": "./assets/images/icons/norshare.png",
+  "link": "./mc/eclipse/",
+  "active": true
+ },
+ {
+  "title": "Aether Client WASM",
+  "version": "1.14.4-wasm",
+  "icon": "./assets/images/mc-icons/aether-grass.png",
+  "link": "./mc/Aether/",
+  "active": true
+ },
+ {
+  "title": "Larp Client WASM",
+  "version": "1.14.4-u1-wasm",
+  "icon": "./assets/images/icons/larp.png",
+  "link": "./mc/larp-client-1.14.4/",
+  "active": true
+ },
+ {
+  "title": "Pixel Client",
+  "version": "1.12.2-v3.0.0",
+  "icon": "./assets/images/icons/pixelclient.png",
+  "link": "./mc/pixelclient-1.12.2/",
+  "active": true
+ },
+ {
+  "title": "Pixel Client WASM",
+  "version": "1.12.2-v3.0.0-wasm",
+  "icon": "./assets/images/icons/pixelclient-wasm.png",
+  "link": "./mc/pixelclient-1.12.2-wasm/",
+  "active": true
+ },
+ {
+  "title": "Tuff Client",
+  "version": "1.12.2-v1.1UT15",
+  "icon": "./assets/images/mc-icons/tuff.png",
+  "link": "./mc/tuffclient/",
+  "active": true
+ },
+ {
+  "title": "Tuff Client WASM",
+  "version": "1.12.2-v1.1UT15-WASM",
+  "icon": "./assets/images/mc-icons/tuff-wasm.png",
+  "link": "./mc/tuffclient-wasm/",
+  "active": true
+ },
+ {
+  "title": "Astra Client",
+  "version": "1.8.8-v1.6",
+  "icon": "./assets/images/icons/astra-client.png",
+  "link": "./mc/astraclient/",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Astra Client WASM",
+  "version": "1.8.8-v1.6-wasm",
+  "icon": "./assets/images/icons/astra-client-wasm.png",
+  "link": "./mc/astraclient-wasm/",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Winston Horror Client",
+  "version": "1.8.8",
+  "icon": "./assets/images/icons/winston-horror.png",
+  "link": "./mc/winston-horror",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Kone Client",
+  "version": "1.8.8",
+  "icon": "./assets/images/icons/kone.png",
+  "link": "./mc/koneclient",
+  "active": true,
+  "download": false
+ },
+ {
+  "title": "Resent Client",
+  "version": "1.8.8-v5.1",
+  "icon": "./assets/images/icons/resent-client.png",
+  "link": "./mc/resentclient/",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Resent Client WASM",
+  "version": "1.8.8-v5.0-wasm",
+  "icon": "./assets/images/icons/resent-client-wasm.png",
+  "link": "./mc/resentclient-wasm/",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Shadow Client",
+  "version": "1.8.8-v4.5-u34",
+  "icon": "./assets/images/mc-icons/skull.png",
+  "link": "./mc/shadowclient/",
+  "active": true,
+  "download": false
+ },
+ {
+  "title": "Pixel Client",
+  "version": "1.8.8-v3.0.0",
+  "icon": "./assets/images/icons/pixelclient.png",
+  "link": "./mc/pixelclient-1.8.8/",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Pixel Client WASM",
+  "version": "1.8.8-v3.0.0-wasm",
+  "icon": "./assets/images/icons/pixelclient-wasm.png",
+  "link": "./mc/pixelclient-1.8.8-wasm/",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "UwU Client",
+  "version": "1.8.8",
+  "icon": "./assets/images/icons/uwu.svg",
+  "link": "./mc/uwuclient/",
+  "active": true,
+  "download": false
+ },
+ {
+  "title": "Fuchsia hacked client",
+  "version": "1.5.2",
+  "icon": "./assets/images/mc-icons/clay.png",
+  "link": "./mc/fuchsia/",
+  "active": true,
+  "download": false
+ }
+]

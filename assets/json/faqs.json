@@ -1,0 +1,26 @@
+[
+    {
+       "question": "What is ReClover Launcher?",
+       "answer": "A local-first Eaglercraft launcher for your browser, forked from Beacon Launcher. Pick a build, press Play, and the game opens right here or in a tab of its own."
+    },
+    {
+       "question": "Where are my settings and installations saved?",
+       "answer": "In your browser's localStorage. Nothing is uploaded anywhere. Clearing site data resets the launcher."
+    },
+    {
+       "question": "How do I add my own client?",
+       "answer": "Open Installations and press 'New installation'. You can pick an existing build or add your own entry with a name, version and link."
+    },
+    {
+       "question": "A build won't load. What now?",
+       "answer": "Split builds (like the NeoJs web build) and the Bedrock port load extra files, so serve the launcher over HTTP from the workspace root (python3 serve.py). For everything else, try the 'New tab' launch mode."
+    },
+    {
+       "question": "Can I reuse the code?",
+       "answer": "ReClover is a fork of Beacon Launcher, which is a fork of Ampler Launcher. If you reuse it, please credit irv77, Dutch Ducks Development and the other authors listed in Credits."
+    },
+    {
+       "question": "How do I add my own mod to the mod marketplace?",
+       "answer": "The mod menu is powered by Eaglerinth (eaglerinth.vercel.app). Submit your mod there and it can show up in the launcher."
+    }
+]

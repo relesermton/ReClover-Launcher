@@ -1,0 +1,194 @@
+/* ReClover additions on top of Beacon's stylesheets */
+
+/* version dropdown: search + favourites + random */
+.dropdownTools {
+    position: relative;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.4vw;
+    padding: 0.5vw;
+    background: #101010;
+    border-bottom: 2px solid #00000066;
+    z-index: 2;
+}
+.dropdownTools input {
+    flex: 1;
+    min-width: 0;
+    padding: 0.55vw 0.7vw;
+    font-family: inherit;
+    font-size: 1vw;
+    color: #f2f2f2;
+    background: #1c1c1c;
+    border: 2px solid #ffffff22;
+    outline: none;
+}
+.dropdownTools input::placeholder { color: #8a8a8a; }
+.dropdownTools input:focus { border-color: #5bbf4a; }
+
+.dropdownToolButton {
+    display: grid;
+    place-items: center;
+    width: 2.4vw;
+    height: 2.4vw;
+    flex: none;
+    font-size: 1.1vw;
+    color: #8a8a8a;
+    background: #1c1c1c;
+    border: 2px solid #ffffff22;
+    cursor: pointer;
+    user-select: none;
+    transition: color 0.12s ease, border-color 0.12s ease;
+}
+.dropdownToolButton:hover { color: #fff; border-color: #ffffff55; }
+.dropdownToolButton.active { color: #ffd75e; border-color: #ffd75e88; }
+#dropdownRandom:hover { color: #8fe07a; border-color: #8fe07a88; }
+
+.dropdownOptions .dropdownFav {
+    margin-left: auto;
+    margin-right: 0.8vw;
+    padding: 0 0.3vw;
+    font-size: 1.4vw;
+    line-height: 1;
+    color: #555;
+    cursor: pointer;
+    transition: color 0.12s ease, text-shadow 0.12s ease;
+}
+.dropdownOptions .dropdownFav:hover { color: #ffd75e; }
+.dropdownOptions .dropdownFav.active { color: #ffd75e; text-shadow: 0 0 0.8vw #ffd75e88; }
+
+/* stats */
+#topbuildslist p { margin: 0.15vw 0; }
+#topbuildslist { padding-left: 0 !important; }
+
+/* import / export row wraps on small screens */
+#settingsbuttons { flex-wrap: wrap; }
+
+@media screen and (max-width: 700px) {
+    .dropdownTools input { font-size: 3vw; padding: 2vw; }
+    .dropdownToolButton { width: 8vw; height: 8vw; font-size: 4vw; }
+    .dropdownOptions .dropdownFav { font-size: 5vw; }
+}
+
+/* Eaglerinth branding as text instead of an image */
+p.modketplace-title {
+    width: auto;
+    margin: 4vh 0 1vh;
+    font-size: 3.2vw;
+    letter-spacing: 0.25vw;
+    color: #8fe07a;
+    text-shadow: 0.22vw 0.22vw 0 #14330d, 0 0 1.4vw #4caf3f88;
+}
+
+/* Credits + Contributors restyled like the End credits poem */
+#credits, #contributors {
+    background-color: #090510;
+    background-image:
+        radial-gradient(2px 2px at 24px 36px, #e6d9ff, transparent),
+        radial-gradient(1px 1px at 92px 82px, #a78bfa, transparent),
+        radial-gradient(1.5px 1.5px at 170px 22px, #f4edff, transparent),
+        radial-gradient(1px 1px at 210px 130px, #b79cff, transparent),
+        radial-gradient(2px 2px at 60px 160px, #8b5cf6, transparent),
+        radial-gradient(1px 1px at 140px 190px, #d9c7ff, transparent),
+        radial-gradient(ellipse at 50% 0%, #251246 0%, transparent 60%),
+        linear-gradient(180deg, #090510 0%, #120a24 55%, #1c0e36 100%);
+    background-size: 260px 220px, 260px 220px, 260px 220px, 260px 220px, 260px 220px, 260px 220px, 100% 100%, 100% 100%;
+    justify-content: flex-start;
+    padding: 4vh 3vw 8vh;
+    box-sizing: border-box;
+}
+
+#credits .contributorstitle, #contributors .contributorstitle {
+    color: #f1e8ff;
+    text-shadow: 0 0 1.2vw #a78bfa, 0.2vw 0.2vw 0 #1b0d31;
+}
+
+#credits > div > p:not(.contributorstitle), #contributors > div > p:not(.contributorstitle) {
+    color: #b9a7d6;
+}
+
+#credits .contributorsdiv, #contributors .contributorsdiv {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 1.6vh;
+    width: 100%;
+    align-items: center;
+}
+
+.contributortile, .credittile {
+    width: min(72vw, 780px);
+    height: auto;
+    min-height: 9vh;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2vh 2vw;
+    background: rgba(16, 8, 32, 0.72);
+    border: 1px solid #5d3f9e;
+    box-shadow: 0 0 2vw #6d4bb044, inset 0 0 2vw #00000088;
+}
+
+.contributortile:hover, .credittile:hover {
+    background: rgba(32, 16, 60, 0.9);
+    border-color: #a78bfa;
+    box-shadow: 0 0 3vw #8b5cf666, inset 0 0 2vw #00000088;
+}
+
+.contributorside {
+    width: auto;
+    padding: 0.4vw 1vw;
+}
+
+.contributorside .contributoruser {
+    font-size: 1.6vw;
+    color: #f5efff;
+    text-shadow: 0 0 0.9vw #a78bfa;
+}
+
+.contributorside .contributordescription {
+    color: #b9a7d6;
+    font-size: 1.05vw;
+    line-height: 1.7;
+}
+
+@media screen and (max-width: 700px) {
+    p.modketplace-title { font-size: 9vw; }
+    .contributorside .contributoruser { font-size: 5vw; }
+    .contributorside .contributordescription { font-size: 3.4vw; }
+    .contributortile, .credittile { width: 86vw; }
+}
+
+/* Launcher background picker */
+.backgroundgrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1vw;
+    padding: 0.5vw;
+}
+.backgroundcard {
+    width: 14vw;
+    min-width: 140px;
+    padding: 0;
+    background: #1d1d1d;
+    border: 2px solid #3a3a3a;
+    border-radius: 4px;
+    overflow: hidden;
+    cursor: pointer;
+    text-align: left;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+.backgroundcard:hover { border-color: #5a5a5a; transform: translateY(-2px); }
+.backgroundcard.selected { border-color: var(--green, #4caf3f); box-shadow: 0 0 1.2vw #4caf3f55; }
+.backgroundcard img { display: block; width: 100%; height: 8vw; object-fit: cover; image-rendering: auto; }
+.backgroundcard__default { display: grid; place-items: center; width: 100%; height: 8vw; background: linear-gradient(135deg, #232323, #2f3a2c); color: #8fae86; font-size: 0.9vw; letter-spacing: 1px; text-transform: uppercase; }
+.backgroundcard p { padding: 0.45vw 0.7vw; font-size: 0.85vw; color: #b9b9b9; font-weight: 700; }
+.backgroundcard.selected p { color: #fff; }
+.backgroundactions { display: flex; flex-wrap: wrap; gap: 10px; padding: 0.5vw; margin-bottom: 0.5vw; }
+
+@media screen and (max-width: 700px) {
+    .backgroundcard { width: 44vw; }
+    .backgroundcard img, .backgroundcard__default { height: 26vw; }
+    .backgroundcard p { font-size: 3vw; padding: 1.4vw; }
+    .backgroundcard__default { font-size: 2.6vw; }
+}

@@ -1,0 +1,317 @@
+[
+ {
+  "title": "Modded 26.3 WASM",
+  "version": "26.3-wasm",
+  "icon": "./assets/images/mc-icons/poplar-log-wasm.png",
+  "link": "./mc/modded-26.3",
+  "active": true
+ },
+ {
+  "title": "Chromium Client WASM",
+  "version": "26.2-u1-wasm",
+  "icon": "./assets/images/icons/chrome.png",
+  "link": "./mc/chromium-client",
+  "active": true
+ },
+ {
+  "title": "Eaglercraft Ranked",
+  "version": "26.2",
+  "icon": "./assets/images/icons/ranked.png",
+  "link": "./mc/ranked-26.2",
+  "active": true
+ },
+ {
+  "title": "EaglyMC",
+  "version": "1.20-u7",
+  "icon": "./assets/images/icons/eaglymc.png",
+  "link": "./mc/EaglyMC",
+  "active": true
+ },
+ {
+  "title": "Eclipse Client",
+  "version": "1.19-1.0.8-wasm",
+  "icon": "./assets/images/icons/norshare.png",
+  "link": "./mc/eclipse/",
+  "active": true
+ },
+ {
+  "title": "Aether Client WASM",
+  "version": "1.14.4-wasm",
+  "icon": "./assets/images/mc-icons/aether-grass.png",
+  "link": "./mc/Aether/",
+  "active": true
+ },
+ {
+  "title": "Larp Client WASM",
+  "version": "1.14.4-u1-wasm",
+  "icon": "./assets/images/icons/larp.png",
+  "link": "./mc/larp-client-1.14.4/",
+  "active": true
+ },
+ {
+  "title": "Pixel Client",
+  "version": "1.12.2-v3.0.0",
+  "icon": "./assets/images/icons/pixelclient.png",
+  "link": "./mc/pixelclient-1.12.2/",
+  "active": true
+ },
+ {
+  "title": "Pixel Client WASM",
+  "version": "1.12.2-v3.0.0-wasm",
+  "icon": "./assets/images/icons/pixelclient-wasm.png",
+  "link": "./mc/pixelclient-1.12.2-wasm/",
+  "active": true
+ },
+ {
+  "title": "Tuff Client",
+  "version": "1.12.2-v1.1UT15",
+  "icon": "./assets/images/mc-icons/tuff.png",
+  "link": "./mc/tuffclient/",
+  "active": true
+ },
+ {
+  "title": "Tuff Client WASM",
+  "version": "1.12.2-v1.1UT15-WASM",
+  "icon": "./assets/images/mc-icons/tuff-wasm.png",
+  "link": "./mc/tuffclient-wasm/",
+  "active": true
+ },
+ {
+  "title": "EaglercraftL 1.9.4",
+  "version": "1.9.4",
+  "icon": "./assets/images/mc-icons/chorus-flower.png",
+  "link": "./mc/1.9.4/",
+  "active": true
+ },
+ {
+  "title": "Eaglerforge",
+  "version": "1.8.8-v1.3.2",
+  "icon": "./assets/images/icons/eaglerforge.png",
+  "link": "./mc/eaglerforge/",
+  "active": true
+ },
+ {
+  "title": "Astra Client",
+  "version": "1.8.8-v1.6",
+  "icon": "./assets/images/icons/astra-client.png",
+  "link": "./mc/astraclient/",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Astra Client WASM",
+  "version": "1.8.8-v1.6-wasm",
+  "icon": "./assets/images/icons/astra-client-wasm.png",
+  "link": "./mc/astraclient-wasm/",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Winston Horror Client",
+  "version": "1.8.8",
+  "icon": "./assets/images/icons/winston-horror.png",
+  "link": "./mc/winston-horror",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Kone Client",
+  "version": "1.8.8",
+  "icon": "./assets/images/icons/kone.png",
+  "link": "./mc/koneclient",
+  "active": true,
+  "download": false
+ },
+ {
+  "title": "Eaglercraft Ranked",
+  "version": "1.8.8",
+  "icon": "./assets/images/icons/ranked.png",
+  "link": "./mc/ranked-1.8.8",
+  "active": true,
+  "download": false
+ },
+ {
+  "title": "Resent Client",
+  "version": "1.8.8-v5.1",
+  "icon": "./assets/images/icons/resent-client.png",
+  "link": "./mc/resentclient/",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Resent Client WASM",
+  "version": "1.8.8-v5.0-wasm",
+  "icon": "./assets/images/icons/resent-client-wasm.png",
+  "link": "./mc/resentclient-wasm/",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Shadow Client",
+  "version": "1.8.8-v4.5-u34",
+  "icon": "./assets/images/mc-icons/skull.png",
+  "link": "./mc/shadowclient/",
+  "active": true,
+  "download": false
+ },
+ {
+  "title": "Pixel Client",
+  "version": "1.8.8-v3.0.0",
+  "icon": "./assets/images/icons/pixelclient.png",
+  "link": "./mc/pixelclient-1.8.8/",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Pixel Client WASM",
+  "version": "1.8.8-v3.0.0-wasm",
+  "icon": "./assets/images/icons/pixelclient-wasm.png",
+  "link": "./mc/pixelclient-1.8.8-wasm/",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "DragonXLite",
+  "version": "1.8.8",
+  "icon": "./assets/images/mc-icons/dragon-head.png",
+  "link": "./mc/dragonxlite/",
+  "active": true,
+  "download": false
+ },
+ {
+  "title": "UwU Client",
+  "version": "1.8.8",
+  "icon": "./assets/images/icons/uwu.svg",
+  "link": "./mc/uwuclient/",
+  "active": true,
+  "download": false
+ },
+ {
+  "title": "Explore Modpack",
+  "version": "1.6.4",
+  "icon": "./assets/images/mc-icons/command-block.png",
+  "link": "./mc/modpacks/explore",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Explore Modpack WASM",
+  "version": "1.6.4-WASM",
+  "icon": "./assets/images/mc-icons/command-block-wasm.png",
+  "link": "./mc/modpacks/explore-wasm",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Ultimate Modpack",
+  "version": "1.6.4",
+  "icon": "./assets/images/mc-icons/command-block.png",
+  "link": "./mc/modpacks/ultimate",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Ultimate Modpack WASM",
+  "version": "1.6.4-WASM",
+  "icon": "./assets/images/mc-icons/command-block-wasm.png",
+  "link": "./mc/modpacks/ultimate-wasm",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Lite Modpack",
+  "version": "1.6.4",
+  "icon": "./assets/images/mc-icons/command-block.png",
+  "link": "./mc/modpacks/lite",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Lite Modpack WASM",
+  "version": "1.6.4-WASM",
+  "icon": "./assets/images/mc-icons/command-block-wasm.png",
+  "link": "./mc/modpacks/lite-wasm",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Magic Modpack",
+  "version": "1.6.4",
+  "icon": "./assets/images/mc-icons/command-block.png",
+  "link": "./mc/modpacks/magic",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Magic Modpack WASM",
+  "version": "1.6.4-WASM",
+  "icon": "./assets/images/mc-icons/command-block-wasm.png",
+  "link": "./mc/modpacks/magic-wasm",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Sky Factory Modpack",
+  "version": "1.6.4",
+  "icon": "./assets/images/mc-icons/command-block.png",
+  "link": "./mc/modpacks/skyfactory",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Sky Factory Modpack WASM",
+  "version": "1.6.4-WASM",
+  "icon": "./assets/images/mc-icons/command-block-wasm.png",
+  "link": "./mc/modpacks/skyfactory-wasm",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Tech Modpack",
+  "version": "1.6.4",
+  "icon": "./assets/images/mc-icons/command-block.png",
+  "link": "./mc/modpacks/tech",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Tech Modpack WASM",
+  "version": "1.6.4-WASM",
+  "icon": "./assets/images/mc-icons/command-block-wasm.png",
+  "link": "./mc/modpacks/tech-wasm",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Vanilla+ Modpack",
+  "version": "1.6.4",
+  "icon": "./assets/images/mc-icons/command-block.png",
+  "link": "./mc/modpacks/vanilla",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Vanilla+ Modpack WASM",
+  "version": "1.6.4-WASM",
+  "icon": "./assets/images/mc-icons/command-block-wasm.png",
+  "link": "./mc/modpacks/vanilla-wasm",
+  "active": true,
+  "download": true
+ },
+ {
+  "title": "Fuchsia hacked client",
+  "version": "1.5.2",
+  "icon": "./assets/images/mc-icons/clay.png",
+  "link": "./mc/fuchsia/",
+  "active": true,
+  "download": false
+ },
+ {
+  "title": "Ayuncraft",
+  "version": "1.5.2",
+  "icon": "./assets/images/icons/ayunami2000.gif",
+  "link": "./mc/ayuncraft-1.5.2/",
+  "active": true,
+  "download": false
+ }
+]

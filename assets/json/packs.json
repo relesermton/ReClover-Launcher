@@ -1,0 +1,32 @@
+[
+ {
+  "resource_pack": "NeoJs Branding",
+  "description": "Swaps the title, pack icon and menu branding over to NeoJs.",
+  "links": "../Eaglercraft 26.3/resourcepacks/NeoJs Branding.zip"
+ },
+ {
+  "resource_pack": "NeoJs Menu Background",
+  "description": "The custom panorama and title-screen art used by the NeoJs build.",
+  "links": "../Eaglercraft 26.3/resourcepacks/NeoJs Menu Background.zip"
+ },
+ {
+  "resource_pack": "NeoJs Settings Text",
+  "description": "Cleans up the options screen labels and helper text.",
+  "links": "../Eaglercraft 26.3/resourcepacks/NeoJs Settings Text.zip"
+ },
+ {
+  "resource_pack": "NeoJs Extra Splashes",
+  "description": "Adds community splash lines to the title-screen rotation.",
+  "links": "../Eaglercraft 26.3/resourcepacks/NeoJs Extra Splashes.zip"
+ },
+ {
+  "resource_pack": "NeoJs Credits Plus",
+  "description": "Extended credits scroll with the NeoJs contributors.",
+  "links": "../Eaglercraft 26.3/resourcepacks/NeoJs Credits Plus.zip"
+ },
+ {
+  "resource_pack": "NeoJs Tooltip Pack",
+  "description": "Restyled item tooltips with cleaner borders and colours.",
+  "links": "../Eaglercraft 26.3/resourcepacks/NeoJs Tooltip Pack.zip"
+ }
+]
