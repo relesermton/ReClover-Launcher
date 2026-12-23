@@ -105,7 +105,7 @@ git push -u origin main
 Then on GitHub open **Settings -> Pages** and set the source to
 **Deploy from a branch**, branch `main`, folder `/ (root)`.
 
-> `mc/` (the 3.7GB client library) is git-ignored on purpose: GitHub Pages has
-> a 1GB site limit and the clients are served far better from your machine.
-> The hosted launcher UI works, but version links only resolve when the
+> `mc/` (the 3.7GB client library) is stored with Git LFS - run
+> `git lfs install` before cloning. GitHub Pages does not serve LFS content,
+> so the hosted launcher UI works but version links only resolve when the
 > clients sit next to it - run `python3 serve.py` locally for full play.
